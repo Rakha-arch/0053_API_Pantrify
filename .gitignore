@@ -1,3 +1,4 @@
+# Android / Gradle
 *.iml
 .gradle
 /local.properties
@@ -13,3 +14,24 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Python backend
+pantrify-backend/.env
+__pycache__/
+*.pyc
+
+# sisa proyek lama (Node.js)
+node_modules/
+package-lock.json
+
+# sisa folder Android/Node lokal (bukan bagian repo API)
+.idea/
+app/
+gradle/
+*.gradle.kts
+gradlew
+gradlew.bat
+gradle.properties
+node_modules/
+package.json
+package-lock.json
